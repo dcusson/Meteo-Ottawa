@@ -1,5 +1,4 @@
 Précipitations mesurées des huit derniers jours :
-24/11: 0.0 mm
 25/11: 0.0 mm
 26/11: 4.3 mm
 27/11: 33.6 mm
@@ -7,6 +6,7 @@ Précipitations mesurées des huit derniers jours :
 29/11: 4.5 mm
 30/11: 12.7 mm
 01/12: 0.0 mm
+02/12: 0.0 mm
 
 Total de 7 jours complets: 56.6 mm
-Date du relevé : 02/12/2026 à 06h44
+Date du relevé : 03/12/2026 à 11h00
